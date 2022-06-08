@@ -7,5 +7,4 @@
 - GameManager
 - GameUIManager
 - MenuManager
-- Timer
-- TimerController
+- [TimerController](https://github.com/mineus64/WWU-Game-Jam-2022/wiki/TimerController)
