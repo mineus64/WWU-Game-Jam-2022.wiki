@@ -3,4 +3,4 @@ Welcome to the WWU-Game-Jam-2022 documentation! We're still deciding on a name f
 ***
 
 # Table of Contents
-1. Background [link to background page here]
+1. [Background](https://github.com/mineus64/WWU-Game-Jam-2022/wiki/Background)
