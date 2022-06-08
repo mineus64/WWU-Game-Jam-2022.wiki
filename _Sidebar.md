@@ -1,6 +1,6 @@
 # Comments
 
-- Background
+- [Background](https://github.com/mineus64/WWU-Game-Jam-2022/wiki/Background)
 
 # Documentation
 
